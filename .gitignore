@@ -1,0 +1,28 @@
+#terraform working directory
+.terraform/
+
+#terraform state files
+*.tfstate
+*.tfstate.*
+
+#terraform variable files
+*.tfvars
+*.tfvars.json
+
+#terraform execution plans
+*.tfplan
+
+#private keys
+*.pem
+*.key
+
+#environment variables
+.env
+.env.*
+
+#macOS files
+.DS_Store
+
+#terraform crash logs
+crash.log
+crash.*.log
